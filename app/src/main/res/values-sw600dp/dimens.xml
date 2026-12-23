@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Generous horizontal margins on tablets, foldables, and large screens (sw >= 600dp) -->
+    <dimen name="content_horizontal_padding">72dp</dimen>
+    <dimen name="content_vertical_padding">24dp</dimen>
+</resources>

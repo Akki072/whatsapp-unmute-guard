@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UnmuteGuard</string>
+    <string name="accessibility_service_label">UnmuteGuard for WhatsApp</string>
+    <string name="accessibility_service_description">Detects when someone mutes you during a WhatsApp group call and automatically taps Unmute to restore your microphone.</string>
+    <string name="notification_service_label">UnmuteGuard Background Call Listener</string>
+    <string name="qs_tile_label">UnmuteGuard</string>
+    <string name="channel_overlay_name">Floating Guard Overlay</string>
+    <string name="channel_overlay_desc">Keeps the floating anti-mute overlay active during WhatsApp calls</string>
+</resources>

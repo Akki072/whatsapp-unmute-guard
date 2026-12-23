@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Edge-to-edge ready theme for Android 16/17 (no deprecated statusBarColor / navigationBarColor) -->
+    <style name="Theme.UnmuteGuard" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/accent_emerald</item>
+        <item name="colorOnPrimary">@color/bg_primary</item>
+        <item name="colorSecondary">@color/accent_emerald_dark</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+    </style>
+</resources>
